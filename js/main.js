@@ -16,7 +16,7 @@ const IMAGE_URLS = {
   property4: "https://cdn.discordapp.com/attachments/1350520218706776238/1529644834967781426/mta-screen_2026-07-23_02-10-29.png?ex=6a62b044&is=6a615ec4&hm=e1d670119b2f581fe58fc8785ad2a73a408432752c4e97609c58baf3a474aba9&",
 
   // الأماكن العامة
-  location1: "https://cdn.discordapp.com/attachments/1350520218706776238/1529580560786264164/location1.png?ex=6a627467&is=6a6122e7&hm=d22a7229c7c583a3849a58949db72d191a21ba4fa3a51ba8ffed8d316066902c&",
+  location1: "https://cdn.discordapp.com/attachments/1250483140737237235/1533844348624572658/location1.png?ex=6a71f75e&is=6a70a5de&hm=375a4e9fb93ad52326ab93f012411b9bb830cfc49a95cee24df716488efc7594&",
   location2: "https://cdn.discordapp.com/attachments/1350520218706776238/1529607648582828133/location2.png?ex=6a628da2&is=6a613c22&hm=2a7136db8837719f2c6cefac21ba719e4622d471513a446679d7224ffcc29eca&",
   location3: "https://cdn.discordapp.com/attachments/1350520218706776238/1529607647974785135/location3.png?ex=6a628da2&is=6a613c22&hm=62b67794438506c32b751e3a53db79669c569ddc19bb1aa2d43bcd628ff23be8&",
   location4: "https://cdn.discordapp.com/attachments/1350520218706776238/1529608176658550874/location4.png?ex=6a628e20&is=6a613ca0&hm=40d29d530fb282f952418bd6675e2a06c9c8b01562c592765ac7e0b5f38de5db&",
